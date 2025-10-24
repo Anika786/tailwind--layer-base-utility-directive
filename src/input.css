@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.btn-purple {
+  @apply bg-purple-600 text-white font-semibold py-2 px-4 rounded;
+}
+
+.card {
+  @apply bg-white shadow-md rounded-lg p-4;
+}
+
+/* Optional dark mode styling */
+.dark .card {
+  @apply bg-gray-800 text-white;
+}
+
+@layer base {
+  h1 {
+    @apply text-5xl;
+  }
+  h2{
+    @apply text-2xl
+  }
+}
+
+@layer utilities {
+  .text-body {
+    font-size: 50px;
+  }
+}
